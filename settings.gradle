@@ -1,0 +1,3 @@
+rootProject.name = 'openrewrite-upgrade-dependency-exact-version'
+include 'recipe'
+include 'consumer'

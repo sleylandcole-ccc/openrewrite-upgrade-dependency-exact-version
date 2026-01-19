@@ -1,0 +1,11 @@
+type: specs.openrewrite.org/v1beta/recipe
+name: com.openrewrite.example.UpgradeToDynamicVersion
+displayName: Upgrade to dynamic version
+description: Upgrade dependency to dynamic version
+recipeList:
+  - org.openrewrite.gradle.UpgradeDependencyVersion:
+      groupId: com.fasterxml.jackson.core
+      artifactId: jackson-core
+      newVersion: "=2.20.+"
+#      newVersion: 2.20.1
+

@@ -1,0 +1,19 @@
+plugins {
+    id 'java'
+    id("org.openrewrite.rewrite") version("7.24.0")
+}
+
+repositories {
+    mavenLocal()
+    mavenCentral()
+}
+
+dependencies {
+    rewrite(project(":recipe"))
+
+    implementation("com.fasterxml.jackson.core:jackson-core:2.18.5")
+}
+
+rewrite {
+    activeRecipe("com.openrewrite.example.UpgradeToDynamicVersion")
+}
