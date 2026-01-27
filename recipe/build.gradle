@@ -9,7 +9,8 @@ repositories {
 
 dependencies {
     implementation(platform("org.openrewrite.recipe:rewrite-recipe-bom:3.22.0"))
-    implementation 'org.openrewrite:rewrite-gradle'
+    implementation 'org.openrewrite.recipe:rewrite-spring'
+
 }
 
 publishing {

@@ -11,9 +11,10 @@ repositories {
 dependencies {
     rewrite(project(":recipe"))
 
-    implementation("com.fasterxml.jackson.core:jackson-core:2.18.5")
+    testImplementation 'org.junit.jupiter:junit-jupiter-api:5.8.1'
 }
 
 rewrite {
-    activeRecipe("com.openrewrite.example.UpgradeToDynamicVersion")
+    activeRecipe("org.openrewrite.java.testing.junit6.JUnit5to6Migration")
+    exportDatatables = true
 }

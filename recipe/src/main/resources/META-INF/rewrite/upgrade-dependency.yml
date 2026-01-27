@@ -3,9 +3,8 @@ name: com.openrewrite.example.UpgradeToDynamicVersion
 displayName: Upgrade to dynamic version
 description: Upgrade dependency to dynamic version
 recipeList:
-  - org.openrewrite.gradle.UpgradeDependencyVersion:
-      groupId: com.fasterxml.jackson.core
-      artifactId: jackson-core
-      newVersion: "=2.20.+"
-#      newVersion: 2.20.1
+  - org.openrewrite.java.dependencies.UpgradeDependencyVersion:
+      groupId: org.junit.jupiter
+      artifactId: junit-jupiter*
+      newVersion: 6.x
 
